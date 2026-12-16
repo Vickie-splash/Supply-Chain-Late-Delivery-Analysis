@@ -85,7 +85,7 @@ Deleted columns that  were empty, or added no value to the analysis:
 * **Error Checks:** Checked the dataset for duplicate order item rows (0 found) and negative sales ( 0 found)
 * **Text Clean-Up:** Trimmed extra spaces and fixed inconsistent capitalization across product category and region names
 
-## 4. Methodology
+## 4.  Methodology
 
 ### Analytical Tools
 This project uses a multi-stage workflow combining Microsoft Excel, SQL, and Power BI across approximately 180,000 order lines and 53 columns from `DataCoSupplyChainDataset.csv`.
@@ -109,7 +109,7 @@ This project uses a multi-stage workflow combining Microsoft Excel, SQL, and Pow
 
 
 
-## 5. Analysis & Findings
+## 5.  Analysis & Findings
 
 ### Late Deliveries by Market
 Across the dataset, a total of **98,977 orders** were delivered late. Breaking down the delays by global market reveals where the highest volume of late deliveries occurs:
@@ -445,3 +445,34 @@ Examining order volume and average delay days across different order item quanti
 * **Larger Orders Share the Remaining Delays Evenly:** Orders with **2, 3, 4, or 5 items** each record almost the exact same number of late deliveries, sitting between **20,315 and 20,385**.
 * **Buying More Items Does Not Cause Longer Delays:** The average delay stays almost identical between **0.56 and 0.57 days**, whether an order has **1 item** or **5 items**. This shows that order size is not what makes shipments take longer.
 
+
+
+### 6. Key Insights 
+
+#### 1.  Operational Failure:
+* **Second Class** is promised in **2 days**, **First Class** in **1 day**, and **Standard Class** in **4 days** yet in reality, **Second Class takes 3.99 days**, practically matching **Standard Class (4.00 days)**.
+* Customers paying for Second Class are receiving Standard Class transit speeds. Because the delays are highly predictable (First Class consistently runs **1 day** late; Second Class runs nearly **2 days** late), the root cause is either unrealistic delivery estimates in the checkout system or a **1-to-2-day warehouse dispatch bottleneck** before orders leave the facility.
+
+#### 2. Broken Paid Tiers Create a Customer Trust Risk
+* **Standard Class** (the lowest-cost tier) is the only shipping option meeting its schedule (**4.00 days** actual vs. **4 days** scheduled), while all three premium tiers (**Same Day**, **First Class**, and **Second Class**) miss their delivery targets.
+* **Business Impact:** The company's highest-paying, most time-sensitive customers experience routine delays. While profit margins remain stable around **12%**, consistently failing paid shipping tiers increases customer churn, support tickets, and refund exposure.
+
+#### 3. Over $21.6M in Top-Line Revenue Is Vulnerable
+* More than **54.7% of total revenue ($20.13M)** is tied to late deliveries, and another **$1.57M** was lost outright to canceled shipments (which carry the lowest average profit margin at **11.72%**).
+* **Business Impact:** Over half of company revenue relies on broken delivery promises. Protecting that **$20.13M** revenue base and recovering even a portion of the **$1.57M** in canceled orders represents the largest immediate financial opportunity.
+
+#### 4. High Concentration in Priority Fulfillment Hubs
+* Delays are heavily concentrated in specific markets, regions, and order profiles rather than spread evenly across the network:
+  * **Markets & Regions:** **LATAM** (**28,044** late) and **Europe** (**27,743** late)—led by **Central America** and **Western Europe**—account for the majority of late shipments.
+  * **Single-Country Hubs:** **France** and **Germany** drive Western Europe's volume; **Turkey** accounts for over half of West Asia's orders; and **Nigeria** generates over **60%** of West Africa's volume.
+  * **Customer & Order Profile:** **Consumer** buyers (over **50%** of orders) and **single-item orders** (over **54%** of volume) represent the core operational load.
+* **Business Impact:** Resolving dispatch and carrier bottlenecks in just **4 to 5 priority hubs** (Central America, France, Germany, Turkey, and Nigeria) and streamlining single-item Consumer fulfillment will eliminate the majority of late deliveries without requiring a full global overhaul.
+
+#### 5. The Bottleneck Is Structural, Not Seasonal or Complexity-Driven
+* **Not Seasonal:** Late deliveries exceed **50%** in every month of the year—even during **November** (the lowest-volume month at **13,466** orders). Growing order volume in smaller markets like **Africa** or **USCA** will scale delays proportionally unless underlying processes change.
+* **Not Order Complexity:** Single-item orders average **0.56 days** of delay compared to **0.57 days** for 5-item orders, and everyday apparel/footwear runs late at the same rate as oversized items like **fire safes** and **kayaks**.
+* **Business Impact:** Warehouse picking/packing complexity and holiday surges are not the root cause. The bottleneck sits upstream in order processing cutoff times or in how transit windows are calculated.
+
+#### 6. Early Deliveries Prove Existing Buffer Capacity
+* **$8.52M** in sales arrived *early* (**Advance shipping**), outpacing the **$6.57M** delivered strictly on time (**Shipping on time**).
+* **Business Impact:** The supply chain already outperforms its schedule on specific lanes. Auditing what drives early arrivals—and replicating those dispatch and routing practices across delayed lanes—provides an immediate internal blueprint for improvement.
