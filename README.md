@@ -136,4 +136,37 @@ Across the dataset, a total of **98,977 orders** were delivered late. Breaking d
   
 * **Lower delays in USCA and Africa:** **USCA** (14,138) and **Africa** (6,340) have the fewest late deliveries 
 
+### Late Deliveries By Order Region 
+
+| Order Region | Total Late Delivery |
+| :--- | :---: |
+| Canada | 468 |
+| Caribbean | 4,415 |
+| Central Africa | 972 |
+| Central America | 15,518 |
+| Central Asia | 306 |
+| East Africa | 1,036 |
+| East of USA | 3,849 |
+| Eastern Asia | 3,955 |
+| Eastern Europe | 2,182 |
+| North Africa | 1,762 |
+| Northern Europe | 5,292 |
+| Oceania | 5,482 |
+| South America | 8,111 |
+| South Asia | 4,350 |
+| South of USA | 2,256 |
+| Southeast Asia | 5,297 |
+| Southern Africa | 617 |
+| Southern Europe | 5,129 |
+| US Center | 3,252 |
+| West Africa | 1,953 |
+| West Asia | 3,322 |
+| West of USA | 4,313 |
+| Western Europe | 15,140 |
+| **Grand Total** | **98,977** |
+
+
+
+
+
 
