@@ -107,21 +107,28 @@ This project uses a multi-stage workflow combining Microsoft Excel, SQL, and Pow
 * ` COUNTIF : To check for values < 0 across Sales
 
 
+
+
 ## 5. Analysis & Findings
 
 ### Late Deliveries by Market
 Across the dataset, a total of **98,977 orders** were delivered late. Breaking down the delays by global market reveals where the highest volume of late deliveries occurs:
 
 | Market | Total Late Deliveries | 
-| |  |  |
-| **LATAM** | 28,044 |
+| :--- | :---: | :---: |
+| **LATAM** | 28,044 | 
 | **Europe** | 27,743 | 
 | **Pacific Asia** | 22,712 | 
 | **USCA** | 14,138 | 
 | **Africa** | 6,340 | 
 | **Grand Total** | **98,977** | 
 
-#### Key Insights
+
+
+
+
+
+#### Key Findings 
 * **Top Two Markets Drive Most Of The Delays:** **LATAM** (28,044 late deliveries) and **Europe** (27,743 late deliveries) have the highest numbers of late orders .
 
   
