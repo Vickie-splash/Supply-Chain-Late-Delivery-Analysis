@@ -197,7 +197,7 @@ Analyzing order volume and average delay days across shipping mode reveals how e
 
 
 
-#### Key Insights
+#### Key Findings 
 * **Second Class Has the Worst Delay:It has the longest average delay at **1.99 days (nearly 2 full days)** across **35,216** orders making it the slowest shipping option.
   
 * **First Class Runs 1 Day Behind Schedule:** **First Class** orders (**27,814** orders) arrive an average of **1.00 day** late. Because customers pay more for faster shipping, a consistent 1-day delay creates a high risk of customer frustration.
@@ -223,7 +223,7 @@ Comparing total late deliveries against the total number of orders in each marke
 
 
 
-#### Key Insights
+#### Key Findings 
 * **Late Deliveries Move Directly with Order Volume:** Markets with higher order counts automatically record higher late deliveries, **LATAM** leads in both total orders (**51,594**) and late deliveries (**28,044**), while **Africa** has the lowest numbers in both categories (**11,614** total orders and **6,340** late deliveries).
 
 *  Because late deliveries rise proportionally with order volume across all five markets, simply growing order volume in smaller markets like **Africa** or **USCA** will generate just as many delays unless the underlying shipping problems are fixed.
@@ -291,7 +291,7 @@ Breaking down **Western Europe**, **West of USA**, **West Asia**, and **West Afr
 | Sáhara Occidental | 2 | 2 |
 | **Grand Total** | **44,807** | **24,728** |
 
-#### Key Insights
+#### Key Findings 
 * **Western Europe Dominates This Group:** **Western Europe** accounts for more than half of all orders (**27,109** out of **44,807**) and late deliveries (**15,140** out of **24,728**) across these four regions, driven largely by **Francia** (**13,222** orders; **7,341** late) and **Alemania** (**9,564** orders; **5,383** late).
   
 * In **West Asia**, **Turquía** generates over half of the region's orders (**3,395** out of **6,009**) and late deliveries (**1,894** out of **3,322**). Similarly, **Nigeria** accounts for more than 60% of **West Africa's** total orders (**2,309** out of **3,696**) and late deliveries (**1,225** out of **1,953**).
@@ -323,7 +323,7 @@ Examining order volume alongside late deliveries across each month of the year r
 | **Nov** | 13,466 | 7,297 |
 | **Grand Total** | **180,519** | **98,977** |
 
-#### Key Insights
+#### Key Findings 
 * **January Leads in Both Orders and Delays:** **January** records the highest activity of the year with **17,138** total orders and **9,385** late deliveries, followed by **March** (**15,747** orders; **8,634** late deliveries) and **May** (**15,743** orders; **8,707** late deliveries).
   
 * **Late deliveries Slowdown in Q4:** Order volume drops noticeably in the fourth quarter, with **November** recording the lowest figures across both categories (**13,466** orders; **7,297** late deliveries), just behind **October** (**13,696** orders; **7,529** late) and **December** (**13,760** orders; **7,530** late).
@@ -352,7 +352,7 @@ Comparing total order counts against late deliveries across these featured produ
 | **Fighting video games** | 838 | 455 |
 | **Grand Total** | **157,272** | **86,079** |
 
-#### Key Insights
+#### Key Findings 
 * **Top Three Products Drive High Delay Counts:** **Perfect Fitness Perfect Rip Deck** (**24,515** orders; **13,473** late deliveries), **Nike Men's CJ Elite 2 TD Football Cleat** (**22,246** orders; **12,121** late deliveries), and **Nike Men's Dri-FIT Victory Golf Polo** (**21,035** orders; **11,476** late deliveries) lead both order volume and late delivery counts in this list.
 * **Over Half of Orders Arrive Late for Every Product:** Across all **157,272** orders in this selection, **86,079** were delivered late— nd every single product has more late deliveries than half of its total orders, from **Perfect Fitness Perfect Rip Deck** (**13,473** of **24,515**) down to **Fighting video games** (**455** of **838**).
   
@@ -372,7 +372,7 @@ Comparing total orders against late deliveries across customer segments shows ho
 | **Home Office** | 32,226 | 17,747 |
 | **Grand Total** | **180,519** | **98,977** |
 
-#### Key Insights
+#### Key Findings 
 * **Consumer Drives Over Half of Volume and Delays:** The **Consumer** segment accounts for the largest share of activity with **93,504** orders and **51,248** late deliveries.
   
 * **Corporate and Home Office Follow Behind:** **Corporate** ranks second with **54,789** orders and **29,982** late deliveries, while **Home Office** is the smallest  at **32,226** orders and **17,747** late deliveries.
@@ -394,12 +394,15 @@ Evaluating total revenue alongside the average order item profit ratio across de
 | **Shipping canceled** | 1,570,305.36 | 11.72% |
 | **Grand Total** | **$36,784,735.01** | **12.06%** |
 
-#### Key Insights
-* **Over Half of Total Revenue Is Tied to Late Deliveries:** **Late delivery** accounts for **$20,126,395.27** out of **$36,784,735.01** in total sales representing more than half of all company revenue exposed to fulfillment delays.
-* **Advance Shipping revenue is more than On-Time Shipping in Sales:** **Advance shipping** generates **8,518,007.89** in revenue compared to **6,570,026.50** for **Shipping on time**, showing that early deliveries contribute a larger share of revenue than orders arriving strictly on schedule.
-* **Canceled Shipments Represent Lost Revenue Potential:** **Shipping canceled** accounts for **$1,570,305.36** in sales, highlighting a notable pool of unfulfilled revenue alongside the lowest average profit ratio (**11.72%**).
-  
-* **Profitability Remains Consistent Across Statuses:** The **Average of Order Item Profit Ratio** stays tightly clustered between **11.72%** and **12.34%** (averaging **12.06%** overall), with **Shipping on time** recording the highest average profit ratio (**12.34%**) and **Late delivery** sitting slightly below the company average at **11.97%**.
+
+
+
+#### Key Findings 
+* **Most Sales Come From Late Orders:** **Late delivery** brings in **20,126,395.27** out of **36,784,735.01** in total sales, meaning over half of all company sales experience delivery delays.
+* **Early Deliveries Bring More Sales Than On-Time Ones:** **Advance shipping** generates **8,518,007.89** in sales, which is higher than the **6,570,026.50** generated by **Shipping on time**.
+* **Canceled Orders Hold Back Sales:** **Shipping canceled** accounts for **$1,570,305.36** in sales, showing a sizable amount of orders that did not go through, along with the lowest average profit margin (**11.72%**).
+* **Profit Margins Stay Almost the Same:** The average profit margin stays steady across all delivery types—ranging from **11.72%** to **12.34%** (with an overall average of **12.06%**). **Shipping on time** has the highest average profit margin (**12.34%**), while **Late delivery** is slightly lower at **11.97%**.
+
 
 
 
