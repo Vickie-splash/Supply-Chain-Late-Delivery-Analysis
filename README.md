@@ -193,19 +193,34 @@ Analyzing order volume and average delay days across shipping mode reveals how e
 | **Same Day** | 9,737 | 0.48 |
 | **Grand Total** | **180,519** | **0.57** |
 
-#### Key Findings 
-* **Second Class Has the Highest Delay:**  having the longest average delay at **1.99 days** across **35,216** orders, making it the slowest shipping option 
-* **First Class Consistently Runs Late:** **First Class** averages **1.00 day** of delay across **27,814** orders, showing that expedited orders frequently miss their tighter delivery windows.
-* **Standard Class Averages Zero Overall Delay:** Although **Standard Class** handles the largest share of orders (**107,752**; **59.69%** of all orders), its overall average delay is **0.00 days** because early and on-time shipments balance out late deliveries.
-* **Same Day Shows Minor Average Delay:** **Same Day** has the smallest order volume (**9,737** orders) and a low overall average delay of **0.48 days**, bringing the company-wide average delay across all **180,519** orders to **0.57 days**.
+
 
 
 
 #### Key Insights
-* **Second Class Has the Worst Delay:** **Second Class** has the longest average delay at **1.99 days (nearly 2 full days)** across **35,216** orders. For example, if a Second Class order was scheduled to take 2 days, it actually took about 4 days on average.
+* **Second Class Has the Worst Delay:It has the longest average delay at **1.99 days (nearly 2 full days)** across **35,216** orders making it the slowest shipping option.
+  
 * **First Class Runs 1 Day Behind Schedule:** **First Class** orders (**27,814** orders) arrive an average of **1.00 day** late. Because customers pay more for faster shipping, a consistent 1-day delay creates a high risk of customer frustration.
-* **Standard Class Balances Out Overall:** **Standard Class** handles the bulk of all orders (**107,752** orders), and its average delay is **0.00 days**. This happens because orders that ship early cancel out the ones that ship late, keeping the overall average on schedule.
+* **Standard Class Has Average Zero Delay: handles the bulk of all orders (**107,752** orders), and its average delay is **0.00 days**.
+  
 * **Same Day Has Small Delays on Average:** **Same Day** is the least used option (**9,737** orders) and averages **0.48 days** (about 11.5 hours) of delay, bringing the overall average delay across all **180,519** orders to **0.57 days** (about 13.7 hours).
 
 
+### Late Deliveries vs. Total Orders by Market
+Comparing total late deliveries against the total number of orders in each market shows how order volume relates to shipping delays across global regions:
+
+| Market | Total Late Delivery | Number of Orders | Late Delivery Rate (%) |
+| :--- | :---: | :---: | :---: |
+| **LATAM** | 28,044 | 51,594 | 54.36% |
+| **Europe** | 27,743 | 50,252 | 55.21% |
+| **Pacific Asia** | 22,712 | 41,260 | 55.05% |
+| **USCA** | 14,138 | 25,799 | 54.80% |
+| **Africa** | 6,340 | 11,614 | 54.59% |
+| **Grand Total** | **98,977** | **180,519** | **54.83%** |
+
+#### Key Insights
+* **More Orders Bring More Delays:** **LATAM** (**51,594** orders) and **Europe** (**50,252** orders) handle the largest share of company business, which explains why they have the highest numbers of late deliveries (**28,044** and **27,743**).
+* **Over Half of Orders Are Late Everywhere:** Across all **180,519** orders, **98,977** arrived late—an overall late delivery rate of **54.83%**. Every single market falls within a tight range of **54.36% to 55.21%**, meaning more than 1 in 2 orders runs late regardless of where the customer is located.
+* **Small Markets Face the Same Delay Risk:** Even though **Africa** (**11,614** orders) and **USCA** (**25,799** orders) have fewer total late deliveries, their customers experience late shipments just as frequently (**54.59%** and **54.80%**) as customers in larger markets.
+* **Company-Wide Issue, Not Regional:** Because every market performs almost identically, shipping delays are driven by broader operational factors—such as shipping methods and scheduling—rather than geography alone.
 
