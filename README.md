@@ -70,11 +70,11 @@ Late deliveries are not an occasional holiday spike or regional troubles, they a
 
 1. **Give Honest Delivery Dates & Earlier Daily Deadlines:** Change the **Second Class** delivery promise on the website from **2 days** to **4 days** so customers know what to expect. Also, set an earlier daily deadline for when orders must be placed so warehouse workers have enough time to pack fast shipping orders before the delivery truck leaves for the day.
 
-2. Focus on the Top Key Areas First:**Focus on fixing warehouse and delivery delays in **Central America, France, Germany, Turkey, and Nigeria** first, and create a fast delivery line for **1-item orders** from everyday shoppers (which make up more than half of all orders).
-3. Prioritize carrier and warehouse reviews in **Central America, France, Germany, Turkey, and Nigeria**, and create a fast-track packing lane for **1-item Consumer orders** (which represent over half of all volume).
+2. Focus on the Top Key Areas First: Focus on fixing warehouse and delivery delays in **Central America, France, Germany, Turkey, and Nigeria** first, and create a fast delivery line for **1-item orders** from everyday shoppers (which make up more than half of all orders).
 
-4. **Copy What Works on Early Orders:** Look at the **8.52M** in orders that arrived *early* to see which warehouses and delivery drivers are doing well, and implement them on slower routes.
-5. **Stop Customers From Canceling:** Send automatic messages to customers when their order is running behind, and offer a small discount or shipping credit so they do not cancel their purchase 
+3. **Copy What Works on Early Orders:** Look at the **8.52M** in orders that arrived *early* to see which warehouses and delivery drivers are doing well, and implement them on slower routes.
+
+4. **Stop Customers From Canceling:** Send automatic messages to customers when their order is running behind, and offer a small discount or shipping credit so they do not cancel their purchase 
 
 
 
