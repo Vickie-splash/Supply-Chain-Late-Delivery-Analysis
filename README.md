@@ -171,7 +171,7 @@ Breaking down the **98,977** late deliveries across individual regions shows the
 
 
 
-#### Key Insights
+#### Key Findings 
 * **Top Two Regions:** Late deliveries happen most in **Central America** (15,518), followed closely by **Western Europe** (15,140).
   
 * **Regional Concentration:** **South America** (8,111), **Oceania** (5,482), and **Southeast Asia** (5,297) round out the top five regions, while **Central Asia** (306) and **Canada** (468) record the lowest numbers of late orders.
@@ -193,7 +193,7 @@ Analyzing order volume and average delay days across shipping mode reveals how e
 | **Same Day** | 9,737 | 0.48 |
 | **Grand Total** | **180,519** | **0.57** |
 
-#### Key Insights
+#### Key Findings 
 * **Second Class Has the Highest Delay:**  having the longest average delay at **1.99 days** across **35,216** orders, making it the slowest shipping option 
 * **First Class Consistently Runs Late:** **First Class** averages **1.00 day** of delay across **27,814** orders, showing that expedited orders frequently miss their tighter delivery windows.
 * **Standard Class Averages Zero Overall Delay:** Although **Standard Class** handles the largest share of orders (**107,752**; **59.69%** of all orders), its overall average delay is **0.00 days** because early and on-time shipments balance out late deliveries.
@@ -201,6 +201,11 @@ Analyzing order volume and average delay days across shipping mode reveals how e
 
 
 
+#### Key Insights
+* **Second Class Has the Worst Delay:** **Second Class** has the longest average delay at **1.99 days (nearly 2 full days)** across **35,216** orders. For example, if a Second Class order was scheduled to take 2 days, it actually took about 4 days on average.
+* **First Class Runs 1 Day Behind Schedule:** **First Class** orders (**27,814** orders) arrive an average of **1.00 day** late. Because customers pay more for faster shipping, a consistent 1-day delay creates a high risk of customer frustration.
+* **Standard Class Balances Out Overall:** **Standard Class** handles the bulk of all orders (**107,752** orders), and its average delay is **0.00 days**. This happens because orders that ship early cancel out the ones that ship late, keeping the overall average on schedule.
+* **Same Day Has Small Delays on Average:** **Same Day** is the least used option (**9,737** orders) and averages **0.48 days** (about 11.5 hours) of delay, bringing the overall average delay across all **180,519** orders to **0.57 days** (about 13.7 hours).
 
 
 
