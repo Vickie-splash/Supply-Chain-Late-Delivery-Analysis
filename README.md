@@ -198,7 +198,7 @@ Analyzing order volume and average delay days across shipping mode reveals how e
 
 
 #### Key Findings 
-* **Second Class Has the Worst Delay:It has the longest average delay at **1.99 days (nearly 2 full days)** across **35,216** orders making it the slowest shipping option.
+*Second Class Has the Worst Delay:It has the longest average delay at **1.99 days (nearly 2 full days)** across **35,216** orders making it the slowest shipping option.
   
 * **First Class Runs 1 Day Behind Schedule:** **First Class** orders (**27,814** orders) arrive an average of **1.00 day** late. Because customers pay more for faster shipping, a consistent 1 day delay creates a high risk of customer frustration.
 * **Standard Class Has Average Zero Delay: handles the bulk of all orders (**107,752** orders), and its average delay is **0.00 days**.
@@ -226,7 +226,7 @@ Comparing total late deliveries against the total number of orders in each marke
 #### Key Findings 
 * **Late Deliveries Move Directly with Order Volume:** Markets with higher order counts automatically  have higher late deliveries, **LATAM** leads in both total orders (**51,594**) and late deliveries (**28,044**), while **Africa** has the lowest numbers in both categories (**11,614** total orders and **6,340** late deliveries).
 
-*  Because late deliveries rise proportionally with order volume across all five markets, simply growing order volume in smaller markets like **Africa** or **USCA** will generate just as many delays unless the underlying shipping problems are fixed.
+* Because late deliveries rise proportionally with order volume across all five markets, simply growing order volume in smaller markets like **Africa** or **USCA** will generate just as many delays unless the underlying shipping problems are fixed.
 
 
 
