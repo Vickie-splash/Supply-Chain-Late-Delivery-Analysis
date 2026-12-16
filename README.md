@@ -517,4 +517,12 @@ Update daily cutoff times for **First Class** (**1 day** promised vs. **2 days**
 * Because late deliveries grow at the exact same rate as order volume in every month and region, pushing for fast sales growth in smaller markets like **Africa** (**6,340** late) or **USCA** (**14,138** late) will only create more late orders and unhappy buyers.
 
 
+### 8. Limitations
+
+* **No Breakdown Between Warehouse Time and Carrier Transit Time:** The dataset tracks the total days between order placement and delivery, but does not separate how long an order sat in the warehouse from how long it spent on the delivery truck. This makes it harder to tell whether delays happen before pickup or while in transit.
+
+* **No Customer Satisfaction or Return Data:** The analysis shows how many orders arrived late and how much revenue was tied to them, but does not include customer review scores, refund rates, or repeat purchase behavior to measure the exact cost of unhappy customers.
+* **Missing Carrier and Warehouse Identifiers:** Individual shipping carriers and specific warehouse locations are not named in the dataset, so performance comparisons can only be made by shipping mode, market, region, and country rather than by specific facility or delivery partner.
+* **Small Sample Sizes in Some Countries:** A few countries had very few orders (for example, **10** orders in Luxembourg or **2** in Kuwait), meaning their 100% or 0% late-delivery rates reflect low order volume rather than true long-term shipping performance.
+
 
