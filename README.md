@@ -427,4 +427,20 @@ Comparing scheduled shipping days against actual delivery time across each shipp
 * **Shipping Takes Longer Than Planned Overall:** Across the entire business, orders are scheduled to take **2.93 days** on average, but actually take **3.50 days** to arrive.
 
 
+### Order Item Quantity vs. Late Deliveries and Average Delay Days
+Examining order volume and average delay days across different order item quantities shows whether larger orders experience longer shipping delays:
+
+| Order Item Quantity | Number of Late Delivery | Average Delay Days |
+| :--- | :---: | :---: |
+| **1** | 99,134.00 | 0.56 |
+| **2** | 20,315.00 | 0.56 |
+| **3** | 20,350.00 | 0.57 |
+| **4** | 20,335.00 | 0.57 |
+| **5** | 20,385.00 | 0.57 |
+| **Grand Total** | **180,519** | **0.57** |
+
+#### Key Findings
+* **Single-Item Orders Make Up Over Half of All Volume:** Orders with a quantity of **1** account for **99,134** out of **180,519** total records—more than half of the entire dataset.
+* **Multi-Item Orders Are Evenly Split:** Orders containing **2, 3, 4, or 5** items each sit around **20,315 to 20,385** records, showing an almost identical distribution across multi-item orders.
+* **Order Size Does Not Increase Delay Time:** The **Average Delay Days** stays virtually flat between **0.56 and 0.57 days** (averaging **0.57 days** overall) regardless of whether a customer buys **1** item or **5** items—proving that order quantity is not what causes shipping delays.
 
