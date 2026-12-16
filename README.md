@@ -526,8 +526,37 @@ Update daily cutoff times for **First Class** (**1 day** promised vs. **2 days**
 * **Small Sample Sizes in Some Countries:** A few countries had very few orders (for example, **10** orders in Luxembourg or **2** in Kuwait), so their 100% or 0% latedelivery rates reflect low order volume rather than true shipping performance.
 
 
-### Conclusion
+### 9. Conclusion
 
 Shipping delays across this supply chain are a consistent, everyday operational problem rather than an occasional seasonal spike. More than half of all orders arrive late across every market, customer segment, and month of the year putting **20.13M** in sales at risk alongside **1.57M** lost to canceled orders.
 
 The data points to a clear path forward: **Standard Class** is the only shipping option meeting its schedule, while paid express tiers (**First Class**, **Second Class**, and **Same Day**) routinely miss their promised deadlines by 1 to 2 days regardless of order size. By updating unrealistic checkout delivery dates, speeding up warehouse dispatch  in the top five high-volume Areas(**Central America, France, Germany, Turkey, and Nigeria**), and copying the workflows behind the **8.52M** in early-arriving orders, the business can quickly cut late deliveries, protect customer trust, and safeguard its core revenue before scaling into new markets.
+
+
+
+
+### 10. Appendix: Data Dictionary
+
+The table below defines the key fields, categories used throughout this supply chain analysis:
+
+| Field / Metric Name | Data Type | Description |
+| :--- | :--- | :--- |
+| **Order ID** | Integer | Unique identifier assigned to each customer order. |
+| **Order Date** | Date / Timestamp | Exact date and time when the customer placed the order. |
+| **Shipping Date** | Date / Timestamp | Exact date and time when the order was shipped out from the facility. |
+| **Order Item Quantity** | Integer | Number of units of a product included in a single order line item (ranging from 1 to 5 in this dataset). |
+| **Sales** | Currency ($) | Total gross revenue generated from the order item before discounts or profit deductions. |
+| **Order Profit Per Order** | Currency ($) | Net profit earned on the order after accounting for product and fulfillment costs. |
+| **Profit Margin (%)** | Percentage (%) | Calculated ratio of net profit to total sales (`Order Profit / Sales`), averaging **12.06%** overall. |
+| **Shipping Mode** | Categorical | Delivery tier selected at checkout: **Standard Class** (4 days), **Second Class** (2 days), **First Class** (1 day), or **Same Day** (0 days). |
+| **Days for Shipment (Scheduled)** | Integer | Promised number of transit days based on the customer's chosen shipping mode. |
+| **Days for Shipping (Real)** | Integer | Actual number of days taken from order placement to customer delivery. |
+| **Delivery Status** | Categorical | Final fulfillment outcome of the order: **Late delivery**, **Advance shipping** (arrived early), **Shipping on time**, or **Shipping canceled**. |
+| **Late Delivery Risk** | Binary (0 / 1) | Flag indicating whether the order arrived past its scheduled delivery window (`1` = Late delivery, `0` = On time or early). |
+| **Delay Days** | Decimal / Integer | Difference between actual shipping days and scheduled shipment days (`Days for Shipping (Real) - Days for Shipment (Scheduled)`). |
+| **Customer Segment** | Categorical | Classification of the buyer: **Consumer** (individual shoppers), **Corporate** (business buyers), or **Home Office**. |
+| **Product Name** | Text | Specific name of the item ordered (e.g., *Perfect Fitness Perfect Rip Deck*, *Nike Men's CJ Elite 2 TD Football Cleat*). |
+| **Market** | Categorical | Broad global sales territory: **LATAM**, **Europe**, **Pacific Asia**, **USCA**, or **Africa**. |
+| **Order Region** | Categorical | Sub-regional geographic grouping within a market (e.g., **Central America**, **Western Europe**, **West Asia**, **West Africa**). |
+| **Order Country** | Text | Destination country where the order was delivered (e.g., **France**, **Germany**, **Turkey**, **Nigeria**). |
+
