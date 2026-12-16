@@ -498,9 +498,9 @@ Update daily cutoff times for **First Class** (**1 day** promised vs. **2 days**
 * **Stop Orders From Sitting in the Warehouse:** Because **First Class** always runs **1 day** late and **Second Class** runs nearly **2 days** late no matter how many items are ordered, check how long packages sit between order placement and carrier pickup. Setting earlier daily order cutoffs or adding an evening driver pickup will remove this delay.
 
 
-#### 2. Fix the Top 5 Busiest Markets And Regions First *(Biggest Payoff)*
+#### 2. Fix the Top 5 Busiest Markets And Regions First 
 * **Focus on the Highest-Volume Areas:** Instead of trying to fix every country at once, review delivery partners and warehouse speed first in **Central America** (within **LATAM**) and **Western Europe** (**France** and **Germany**), along with **Turkey** (West Asia) and **Nigeria** (West Africa).
-* **Set Up a Fast Line for Single-Item Orders:** Since everyday **Consumer** shoppers (over **50%** of orders) and **1-item orders** (over **54%** of volume) make up most of the shipments, create a fast delivery lane just for single-item orders in these Region/ Market 
+* **Set Up a Fast delivery Line for Single Item Orders:** Since everyday **Consumer** shoppers (over **50%** of orders) and **1 item orders** (over **54%** of volume) make up most of the shipments, create a fast delivery lane just for single item orders in these Regions/ Markets
 
 
 #### 3. Copy What Already Works on Early Deliveries 
@@ -523,6 +523,11 @@ Update daily cutoff times for **First Class** (**1 day** promised vs. **2 days**
 
 * **No Customer Satisfaction or Return Data:** The analysis shows how many orders arrived late and how much revenue was tied to them, but does not include customer review scores, refund rates, or repeat purchase behavior to measure the exact cost of unhappy customers.
 * **Missing Carrier and Warehouse Identifiers:** Individual shipping carriers and specific warehouse locations are not named in the dataset, so performance comparisons can only be made by shipping mode, market, region, and country rather than by specific facility or delivery partner.
-* **Small Sample Sizes in Some Countries:** A few countries had very few orders (for example, **10** orders in Luxembourg or **2** in Kuwait), meaning their 100% or 0% late-delivery rates reflect low order volume rather than true long-term shipping performance.
+* **Small Sample Sizes in Some Countries:** A few countries had very few orders (for example, **10** orders in Luxembourg or **2** in Kuwait), so their 100% or 0% latedelivery rates reflect low order volume rather than true shipping performance.
 
 
+### Conclusion
+
+Shipping delays across this supply chain are a consistent, everyday operational problem rather than an occasional seasonal spike. More than half of all orders arrive late across every market, customer segment, and month of the year putting **20.13M** in sales at risk alongside **1.57M** lost to canceled orders.
+
+The data points to a clear path forward: **Standard Class** is the only shipping option meeting its schedule, while paid express tiers (**First Class**, **Second Class**, and **Same Day**) routinely miss their promised deadlines by 1 to 2 days regardless of order size. By updating unrealistic checkout delivery dates, speeding up warehouse dispatch  in the top five high-volume Areas(**Central America, France, Germany, Turkey, and Nigeria**), and copying the workflows behind the **8.52M** in early-arriving orders, the business can quickly cut late deliveries, protect customer trust, and safeguard its core revenue before scaling into new markets.
