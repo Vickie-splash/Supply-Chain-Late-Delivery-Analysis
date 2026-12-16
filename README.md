@@ -303,3 +303,39 @@ while **Omán** (**8** orders), **Baréin** (**4** orders), and **Kuwait** (**2*
 
 
 
+
+### Monthly Order Volume vs. Late Deliveries
+Examining order volume alongside late deliveries across each month of the year reveals seasonal ordering trends and how consistently delays occur throughout the calendar:
+
+| Month | Number of Orders | Total of Late Delivery |
+| :--- | :---: | :---: |
+| **Jan** | 17,138 | 9,385 |
+| **Mar** | 15,747 | 8,634 |
+| **May** | 15,743 | 8,707 |
+| **Jul** | 15,681 | 8,444 |
+| **Aug** | 15,583 | 8,650 |
+| **Sep** | 15,223 | 8,427 |
+| **Jun** | 15,031 | 8,135 |
+| **Apr** | 15,008 | 8,347 |
+| **Feb** | 14,443 | 7,892 |
+| **Dec** | 13,760 | 7,530 |
+| **Oct** | 13,696 | 7,529 |
+| **Nov** | 13,466 | 7,297 |
+| **Grand Total** | **180,519** | **98,977** |
+
+#### Key Insights
+* **January Leads in Both Orders and Delays:** **January** records the highest activity of the year with **17,138** total orders and **9,385** late deliveries, followed by **March** (**15,747** orders; **8,634** late deliveries) and **May** (**15,743** orders; **8,707** late deliveries).
+  
+* **Late deliveries Slowdown in Q4:** Order volume drops noticeably in the fourth quarter, with **November** recording the lowest figures across both categories (**13,466** orders; **7,297** late deliveries), just behind **October** (**13,696** orders; **7,529** late) and **December** (**13,760** orders; **7,530** late).
+  
+* **More Than Half of Orders Are Late Every Single Month:** Comparing the two columns side by side shows that over 50% of orders arrive late in every month of the year ranging from **7,297** late deliveries out of **13,466** orders in **November** to **9,385** late deliveries out of **17,138** orders in **January**.
+
+
+
+
+
+
+
+
+
+
