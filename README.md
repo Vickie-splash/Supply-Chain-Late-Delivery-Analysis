@@ -39,7 +39,7 @@ The project was carried out as a multi-tool data analytics project using:
 
 
 
-## Data Description
+## 3. Data Description
 
 ### Dataset Overview
 The dataset (`DataCoSupplyChainDataset.csv`) has about **180,000 order lines** and **53 columns**. It covers order and shipping dates, expected vs. actual shipping days, delivery status, shipping modes, markets, regions, product categories, sales, discounts, and profits
