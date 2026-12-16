@@ -37,6 +37,24 @@ The project was carried out as a multi-tool data analytics project using:
 * **Power BI** — interactive dashboarding, visual KPI tracking, and slicers
 
 
+## 2.  Executive Summary
+
+### Project Overview
+This analysis examines **180,519 customer orders** totaling **36.78M in sales** across global markets to uncover why shipping delays happen, which parts of the business are affected most, and how to fix them.
+
+### The Core Problem
+Late deliveries are not an occasional holiday spike or regional troubles, they are everyday operational issue across the entire business. **Over half of all orders arrive late** in every market, every month of the year, and across every customer group. 
+
+* **Revenue at Risk:** **20.13M (54.7% of total sales)** comes from orders delivered late, while another **1.57M** was lost completely to canceled shipments.
+* **Broken Express Promises:** Customers paying extra for faster delivery are let down the most. **Second Class** takes **3.99 days** instead of the promised **2 days**, **First Class** runs **1 full day late** (**2 days** vs. **1 day**), and **Same Day** frequently slips (**0.48 days**). Meanwhile, **Standard Class** handles the most orders (**107,752**) and is the only tier that delivers on time (**4.00 days**).
+* **Warehouse Handoff Is the Problem:** Orders with **1 item** have the exact same average delay (**0.56 days**) as orders with **5 items** (**0.57 days**), proving that packing big or heavy orders is not what slows things down. Instead, orders are either sitting in the warehouse for **1 to 2 days** before pickup or checkout delivery estimates are set too aggressively.
+* **Late deliveries Concentrates in these Key Areas:** **LATAM** and **Europe** drive the highest volume of late deliveries, led by **Central America**, **France**, and **Germany**, alongside  **Turkey** (West Asia) and **Nigeria** (West Africa).
+
+### Recommended Path Forward
+1. **Fix Checkout Promises & Cutoff Times:** Update **Second Class** delivery estimates to match actual transit speeds and move daily warehouse order cutoffs earlier so express orders leave the building on schedule.
+2. **Focus on the Top Key Areas First:** Prioritize carrier and warehouse reviews in **Central America, France, Germany, Turkey, and Nigeria**, and create a fast-track packing lane for **1-item Consumer orders** (which represent over half of all volume).
+3. **Copy What Works on Early Deliveries:** Check the **$8.52M**  orders that arrived *early* (**Advance shipping**) and apply those same pickup schedules and carrier workflows to slower routes.
+4. **Prevent Cancellations:** Set automatic delay alerts with small shipping credits to recover part of the **$1.57M** lost to canceled orders before frustrated buyers walk away.
 
 
 ## 3. Data Description
