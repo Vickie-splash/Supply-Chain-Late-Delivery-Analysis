@@ -381,3 +381,26 @@ Comparing total orders against late deliveries across customer segments shows ho
   
 * Because late deliveries scale directly with order volume across all three segments, **Consumer** customers experience the highest total number of delayed shipments, while **Corporate** and **Home Office** buyers face the same recurring delay pattern on a smaller order base.
 
+
+
+### Total Sales and Profit Ratio by Delivery Status
+Evaluating total revenue alongside the average order item profit ratio across delivery outcomes shows how fulfillment performance connects to sales volume and profitability:
+
+| Delivery Status | Total Sales | Average of Order Item Profit Ratio |
+| :--- | :---: | :---: |
+| **Late delivery** | 20,126,395.27 | 11.97% |
+| **Advance shipping** | 8,518,007.89 | 12.15% |
+| **Shipping on time** | 6,570,026.50 | 12.34% |
+| **Shipping canceled** | 1,570,305.36 | 11.72% |
+| **Grand Total** | **$36,784,735.01** | **12.06%** |
+
+#### Key Insights
+* **Over Half of Total Revenue Is Tied to Late Deliveries:** **Late delivery** accounts for **$20,126,395.27** out of **$36,784,735.01** in total sales representing more than half of all company revenue exposed to fulfillment delays.
+* **Advance Shipping revenue is more than On-Time Shipping in Sales:** **Advance shipping** generates **8,518,007.89** in revenue compared to **6,570,026.50** for **Shipping on time**, showing that early deliveries contribute a larger share of revenue than orders arriving strictly on schedule.
+* **Canceled Shipments Represent Lost Revenue Potential:** **Shipping canceled** accounts for **$1,570,305.36** in sales, highlighting a notable pool of unfulfilled revenue alongside the lowest average profit ratio (**11.72%**).
+  
+* **Profitability Remains Consistent Across Statuses:** The **Average of Order Item Profit Ratio** stays tightly clustered between **11.72%** and **12.34%** (averaging **12.06%** overall), with **Shipping on time** recording the highest average profit ratio (**12.34%**) and **Late delivery** sitting slightly below the company average at **11.97%**.
+
+
+
+
