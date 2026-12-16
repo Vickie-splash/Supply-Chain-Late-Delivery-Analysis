@@ -485,33 +485,11 @@ More than half of the company's revenue is tied to delayed orders. Fixing late d
 
 ### 7. Recommendations
 
-#### 1. Fix Checkout Delivery Promises and Speed Up Warehouse Dispatch
-* **Give Honest Delivery Estimates at Checkout:** Change the **Second Class** delivery estimate from **2 days** to **4 days** (or speed up shipping) so customers are not promised delivery dates the company cannot meet. Also check **First Class** (**1 day** promised vs. **2 days** actual) and **Same Day** (**0 days** promised vs. **0.48 days** actual) so orders placed late in the day are given realistic arrival dates.
-* **Stop Orders From Sitting in the Warehouse:** Because **First Class** always runs **1 day** late and **Second Class** runs nearly **2 days** late no matter how many items are ordered, check how long orders wait between being placed and being handed to the delivery driver. Setting earlier daily order cutoffs or adding a late-afternoon driver pickup can remove this delay.
-
-#### 2. Focus on the Top 5 Busiest Hubs First
-* **Fix Shipping in the Biggest Problem Areas:** Start by reviewing delivery partners and warehouse speed in **Central America** (within **LATAM**) and **Western Europe**—especially **France** and **Germany** along with these countries **Turkey** (West Asia) and **Nigeria** (West Africa).
-* **Speed Up Single-Item Orders for Everyday Shoppers:** Since individual **Consumer** shoppers (over **50%** of orders) and **1-item orders** (over **54%** of volume) make up most of the delayed packages, set up a fast-track packing line just for single-item orders in these top hubs.
-* **Why This Matters:** Fixing just these top locations will solve most of the company's late deliveries and protect the **$20.13M** in sales currently affected by delays—without needing to overhaul every country at once.
-
-#### 3. Copy What Already Works on Early Deliveries
-* **Look at Why Some Orders Arrive Early:** Review the **8.52M** in orders that arrived *early* (**Advance shipping**) to see which warehouses, delivery partners, and routes are consistently beating their deadlines.
-* **Use Those Same Methods on Slow Routes:** Take the pickup schedules, carrier choices, and packing habits from those early orders and use them on slower routes in **LATAM** and **Europe**.
-.
-#### 4. 
-* **Send Automatic Updates When Orders Run Behind:** Message customers automatically if their order is delayed at the warehouse and offer a small shipping credit or discount so they do not cancel.
 
 
-#### 5. Fix Shipping Delays Before Pushing for Growth in Smaller Markets
-* **Hold Off on Aggressive Growth Until Delays Drop:** Because late deliveries rise at the exact same pace as order volume in every region and month, pushing for more sales in smaller markets like **Africa** (**6,340** late) or **USCA** (**14,138** late) will only create more late orders.
+To protect the **20.13M** in sales currently affected by late deliveries and win back revenue from **1.57M** in canceled orders, the business should take five focused stepsstarting with quick fixes that cost nothing to put in place.
 
 
-  
-### Action Plan & Recommendations
-
-To protect the **$20.13M** in sales currently affected by late deliveries and win back revenue from **$1.57M** in canceled orders, the business should take five focused steps—starting with quick fixes that cost nothing to put in place.
-
----
 
 #### 1. Give Honest Delivery Dates & Speed Up Warehouse Handoffs 
 * **Fix Delivery Promises at Checkout:** Change **Second Class** delivery estimates from **2 days** to **4 days** (or fix the warehouse delay) so customers are not promised arrival dates the company cannot meet.
@@ -522,21 +500,21 @@ Update daily cutoff times for **First Class** (**1 day** promised vs. **2 days**
 
 #### 2. Fix the Top 5 Busiest Markets And Regions First *(Biggest Payoff)*
 * **Focus on the Highest-Volume Areas:** Instead of trying to fix every country at once, review delivery partners and warehouse speed first in **Central America** (within **LATAM**) and **Western Europe** (**France** and **Germany**), along with **Turkey** (West Asia) and **Nigeria** (West Africa).
-* **Set Up a Fast Line for Single-Item Orders:** Since everyday **Consumer** shoppers (over **50%** of orders) and **1-item orders** (over **54%** of volume) make up most of the shipments, create a fast-track packing lane just for single-item orders in these five hubs.
-* **What You Gain:** Solves most of the company's late deliveries and protects the biggest share of revenue without the high cost of a worldwide overhaul.
+* **Set Up a Fast Line for Single-Item Orders:** Since everyday **Consumer** shoppers (over **50%** of orders) and **1-item orders** (over **54%** of volume) make up most of the shipments, create a fast delivery lane just for single-item orders in these Region/ Market 
 
-#### 3. Copy What Already Works on Early Deliveries *(Zero-Cost Fix)*
-* **Study Early-Arriving Orders:** Look closely at the **$8.52M** in orders that arrived *early* (**Advance shipping**) to see which warehouses, delivery companies, and pickup times consistently beat their deadlines.
+
+#### 3. Copy What Already Works on Early Deliveries 
+* Look closely at the **8.52M** in orders that arrived *early* (**Advance shipping**) to see which warehouses, delivery companies, and pickup times consistently beat their deadlines.
 * **Use Those Same Habits on Slow Routes:** Copy those exact delivery partners and pickup schedules onto slower routes in **LATAM** and **Europe**.
-* **What You Gain:** Speeds up slow routes by copying what already works inside the company, without buying new tools or systems.
 
-#### 4. Stop Delayed Orders From Turning Into Cancellations *(Win Back Lost Sales)*
-* **Find Out Why $1.57M in Orders Were Canceled:** Check why orders in the **Shipping canceled** group (**$1.57M** in lost sales and the lowest profit margin at **11.72%**) were canceled—specifically whether slow warehouse dispatch or out-of-stock items caused customers to walk away.
+
+#### 4. Stop Delayed Orders From Turning Into Cancellations
+
 * **Send Automatic Delay Updates:** Automatically message customers if their order falls behind at the warehouse, and offer a small shipping credit or discount to keep them from canceling.
-* **What You Gain:** Brings back lost sales and protects profit margins before delayed orders turn into cancellations.
 
-#### 5. Fix Shipping Delays Before Pushing for Growth in Smaller Markets *(Protect Future Growth)*
-* **Wait to Scale Until Delivery Speeds Improve:** Because late deliveries grow at the exact same rate as order volume in every month and region, pushing for fast sales growth in smaller markets like **Africa** (**6,340** late) or **USCA** (**14,138** late) will only create more late orders and unhappy buyers.
-* **What You Gain:** Makes sure future marketing and sales growth builds loyal, repeat customers instead of creating more shipping complaints.
+
+#### 5. Fix Shipping Delays Before Pushing for Growth in Smaller Markets 
+* Because late deliveries grow at the exact same rate as order volume in every month and region, pushing for fast sales growth in smaller markets like **Africa** (**6,340** late) or **USCA** (**14,138** late) will only create more late orders and unhappy buyers.
+
 
 
