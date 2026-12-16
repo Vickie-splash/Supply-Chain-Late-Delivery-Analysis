@@ -33,7 +33,7 @@ To analyze the supply chain dataset provided in order to identify where, how, an
 The project was carried out as a multi-tool data analytics project using:
 
 * **Microsoft Excel** — data importing (1252: Western European encoding), duplicate/anomaly checks, and text standardization
-* **SQL (SQLite / SSMS)** — structured business queries, late delivery rate breakdowns, and profit comparisons
+
 * **Power BI** — interactive dashboarding, visual KPI tracking, and slicers
 
 
@@ -93,13 +93,35 @@ This project uses a multi-stage workflow combining Microsoft Excel, SQL, and Pow
 | Stage | Tool | Core Activities & Deliverables |
 | :--- | :--- | :--- |
 | 1. Data Preparation & Cleaning | Microsoft Excel (`Raw_Data`, `Clean_Data`, `Final_Data`) | Imported `DataCoSupplyChainDataset.csv` using `1252: Western European` encoding; removed masked, empty, or unneeded columns (`Customer Email`, `Customer Password`, `Product Description`, `Product Image`, `Order Zipcode`); merged `Customer_Name`; split out `Order Date`, `Year`, and `Month`; calculated `Delay_Days`; checked for duplicate order items and negative sales; and standardized text fields|
-| 2. Supply Chain & Profit Querying | SQL | Queried the cleaned order records to analyze delivery status shares, late delivery rates and average delays by shipping mode, market, and region,monthly trends, and profit on late vs. on-time orders |
-| 3. Interactive Visualization | Microsoft Power BI | Built an interactive dashboard with KPI cards, slicers, and visuals tracking delivery performance, shipping modes, regions, product categories, sales, and profit |
+
+| 2. Interactive Visualization | Microsoft Power BI | Built an interactive dashboard with KPI cards, slicers, and visuals tracking delivery performance, shipping modes, regions, product categories, sales, and profit |
 
 ### Excel Functions Used
 * `TRIM` : Removed extra spaces from text columns.
 * `PROPER` : Standardized capitalization across colunms
 * ` COUNTIF : To check for values < 0 across Sales
 
+
+## 5. Analysis & Findings
+
+### Late Deliveries by Market
+Across the dataset, a total of **98,977 orders** were delivered late. Breaking down the delays by global market reveals where the highest volume of late deliveries occurs:
+
+| Market | Total Late Deliveries | 
+| :--- | :---: | :---: |
+| **LATAM** | 28,044 |
+| **Europe** | 27,743 | 
+| **Pacific Asia** | 22,712 | 
+| **USCA** | 14,138 | 
+| **Africa** | 6,340 | 
+| **Grand Total** | **98,977** | 
+
+#### Key Insights
+* **Top Two Markets Drive Most Of The Delays:** **LATAM** (28,044 late deliveries) and **Europe** (27,743 late deliveries) have the highest numbers of late orders .
+
+  
+* **3rd Highest Market, Pacific Asia:**  with **22,712** late deliveries (22.95%)
+  
+* **Lower delays in USCA and Africa:** **USCA** (14,138) and **Africa** (6,340) have the fewest late deliveries 
 
 
