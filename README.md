@@ -335,6 +335,30 @@ Examining order volume alongside late deliveries across each month of the year r
 
 
 
+### Top 10 Products: Order Volume vs. Late Deliveries
+Comparing total order counts against late deliveries across these featured products highlights which items drive the highest volume of shipping delays:
+
+| Product Name | Number of Orders | Total Late Delivery |
+| :--- | :---: | :---: |
+| **Perfect Fitness Perfect Rip Deck** | 24,515 | 13,473 |
+| **Nike Men's CJ Elite 2 TD Football Cleat** | 22,246 | 12,121 |
+| **Nike Men's Dri-FIT Victory Golf Polo** | 21,035 | 11,476 |
+| **O'Brien Men's Neoprene Life Vest** | 19,298 | 10,565 |
+| **Field & Stream Sportsman 16 Gun Fire Safe** | 17,325 | 9,516 |
+| **Pelican Sunstream 100 Kayak** | 15,500 | 8,492 |
+| **Diamondback Women's Serene Classic Comfort Bi** | 13,729 | 7,487 |
+| **Nike Men's Free 5.0+ Running Shoe** | 12,169 | 6,629 |
+| **Under Armour Girls' Toddler Spine Surge Runni** | 10,617 | 5,865 |
+| **Fighting video games** | 838 | 455 |
+| **Grand Total** | **157,272** | **86,079** |
+
+#### Key Insights
+* **Top Three Products Drive High Delay Counts:** **Perfect Fitness Perfect Rip Deck** (**24,515** orders; **13,473** late deliveries), **Nike Men's CJ Elite 2 TD Football Cleat** (**22,246** orders; **12,121** late deliveries), and **Nike Men's Dri-FIT Victory Golf Polo** (**21,035** orders; **11,476** late deliveries) lead both order volume and late delivery counts in this list.
+* **Over Half of Orders Arrive Late for Every Product:** Across all **157,272** orders in this selection, **86,079** were delivered late— nd every single product has more late deliveries than half of its total orders, from **Perfect Fitness Perfect Rip Deck** (**13,473** of **24,515**) down to **Fighting video games** (**455** of **838**).
+  
+* **Oversized & Specialty Gear Included:** Bulky or specialized items such as **Field & Stream Sportsman 16 Gun Fire Safe** (**17,325** orders; **9,516** late), **Pelican Sunstream 100 Kayak** (**15,500** orders; **8,492** late), and **Diamondback Women's Serene Classic Comfort Bi** (**13,729** orders; **7,487** late) account for substantial delay volumes alongside everyday apparel and footwear.
+  
+* The top nine items each exceed **10,000** orders and **5,800** late deliveries, whereas **Fighting video games** sits far lower at **838** total orders and **455** late deliveries yet still experiences late shipments on more than half of its orders.
 
 
 
