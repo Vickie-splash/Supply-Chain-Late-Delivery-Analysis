@@ -45,17 +45,47 @@ This analysis examines **180,519 customer orders** totaling **36.78M in sales** 
 ### The Core Problem
 Late deliveries are not an occasional holiday spike or regional troubles, they are everyday operational issue across the entire business. **Over half of all orders arrive late** in every market, every month of the year, and across every customer group. 
 
-* **Revenue at Risk:** **20.13M (54.7% of total sales)** comes from orders delivered late, while another **1.57M** was lost completely to canceled shipments.
-* **Broken Express Promises:** Customers paying extra for faster delivery are let down the most. **Second Class** takes **3.99 days** instead of the promised **2 days**, **First Class** runs **1 full day late** (**2 days** vs. **1 day**), and **Same Day** frequently slips (**0.48 days**). Meanwhile, **Standard Class** handles the most orders (**107,752**) and is the only tier that delivers on time (**4.00 days**).
-* **Warehouse Handoff Is the Problem:** Orders with **1 item** have the exact same average delay (**0.56 days**) as orders with **5 items** (**0.57 days**), proving that packing big or heavy orders is not what slows things down. Instead, orders are either sitting in the warehouse for **1 to 2 days** before pickup or checkout delivery estimates are set too aggressively.
-* **Late deliveries Concentrates in these Key Areas:** **LATAM** and **Europe** drive the highest volume of late deliveries, led by **Central America**, **France**, and **Germany**, alongside  **Turkey** (West Asia) and **Nigeria** (West Africa).
+
+* **Over Half of Sales Are at Risk:** **20.13M** in sales comes from orders that arrived late, and another **1.57M** was lost completely because orders were canceled.
+* **Fast Shipping Options Are Failing Customers:** Customers who pay extra for fast shipping are the ones being let down the most:
+  * **Second Class** is promised in **2 days**, but actually takes nearly **4 days (3.99 days)**.
+  * **First Class** is promised in **1 day**, but actually takes **2 days**.
+  * **Same Day** is promised the same day, but often arrives the next day (**0.48 days** late on average).
+  * **Standard Class** handles the most orders (**107,752**), and is the **only one** that arrives on time (**4 days** promised, **4.00 days** actual).
+    
+* **The Delay Happens Before the Truck Leaves:** Ordering **1 item** has the exact same average delay (**0.56 days**) as ordering **5 items** (**0.57 days**). This proves that warehouse workers are not slow at packing big boxes. Instead, packages are sitting in the warehouse waiting for pickup, or the website is promising delivery dates that are too fast to keep.
+  
+* **Most Delays Happen in Just Five Places:** **LATAM** and **Europe** have the most late orders—especially **Central America**, **France**, and **Germany**—along with **Turkey** and **Nigeria**.
+
+
+
+
+
+
+
+
 
 ### Recommended Path Forward
-1. **Fix Checkout Promises & Cutoff Times:** Update **Second Class** delivery estimates to match actual transit speeds and move daily warehouse order cutoffs earlier so express orders leave the building on schedule.
-2. **Focus on the Top Key Areas First:** Prioritize carrier and warehouse reviews in **Central America, France, Germany, Turkey, and Nigeria**, and create a fast-track packing lane for **1-item Consumer orders** (which represent over half of all volume).
-3. **Copy What Works on Early Deliveries:** Check the **$8.52M**  orders that arrived *early* (**Advance shipping**) and apply those same pickup schedules and carrier workflows to slower routes.
-4. **Prevent Cancellations:** Set automatic delay alerts with small shipping credits to recover part of the **$1.57M** lost to canceled orders before frustrated buyers walk away.
 
+
+1. **Give Honest Delivery Dates & Earlier Daily Deadlines:** Change the **Second Class** delivery promise on the website from **2 days** to **4 days** so customers know what to expect. Also, set an earlier daily deadline for when orders must be placed so warehouse workers have enough time to pack fast shipping orders before the delivery truck leaves for the day.
+
+2. **Focus on the Top Key Areas First:**Focus on fixing warehouse and delivery delays in **Central America, France, Germany, Turkey, and Nigeria** first, and create a fast delivery line for **1-item orders** from everyday shoppers (which make up more than half of all orders).
+3. **Prioritize carrier and warehouse reviews in **Central America, France, Germany, Turkey, and Nigeria**, and create a fast-track packing lane for **1-item Consumer orders** (which represent over half of all volume).
+
+4. **Copy What Works on Early Orders:** Look at the **8.52M** in orders that arrived *early* to see which warehouses and delivery drivers are doing well, and implement them on slower routes.
+5. **Stop Customers From Canceling:** Send automatic messages to customers when their order is running behind, and offer a small discount or shipping credit so they do not cancel their purchase 
+
+
+
+
+
+
+
+
+
+
+#
 
 ## 3. Data Description
 
