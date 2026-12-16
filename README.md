@@ -97,9 +97,9 @@ This project uses a multi-stage workflow combining Microsoft Excel, SQL, and Pow
 | 3. Interactive Visualization | Microsoft Power BI | Built an interactive dashboard with KPI cards, slicers, and visuals tracking delivery performance, shipping modes, regions, product categories, sales, and profit |
 
 ### Excel Functions Used
-* `TRIM` — Removed extra spaces from text columns[span_4](start_span)[span_4](end_span).
-* `PROPER` — Standardized capitalization across colunmsf
-
+* `TRIM` : Removed extra spaces from text columns.
+* `PROPER` : Standardized capitalization across colunms
+* ` COUNTIF : To check for values < O across Sales
 
 
 
