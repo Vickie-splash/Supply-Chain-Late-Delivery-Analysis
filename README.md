@@ -209,7 +209,7 @@ Analyzing order volume and average delay days across shipping mode reveals how e
 
 
 
-### Late Deliveries vs. Total Orders by Market
+### Late Deliveries vs. Number Of Orders by Market
 Comparing total late deliveries against the total number of orders in each market shows how order volume relates to shipping delays across global regions:
 
 | Market | Total Late Delivery | Number of Orders |
@@ -221,8 +221,12 @@ Comparing total late deliveries against the total number of orders in each marke
 | **Africa** | 6,340 | 11,614 |
 | **Grand Total** | **98,977** | **180,519** |
 
-#### Key Insights
 
+
+#### Key Insights
+* **Late Deliveries Move Directly with Order Volume:** Markets with higher order counts automatically record higher late deliveries, **LATAM** leads in both total orders (**51,594**) and late deliveries (**28,044**), while **Africa** has the lowest numbers in both categories (**11,614** total orders and **6,340** late deliveries).
+
+*  Because late deliveries rise proportionally with order volume across all five markets, simply growing order volume in smaller markets like **Africa** or **USCA** will generate just as many delays unless the underlying shipping problems are fixed.
 
 
 
