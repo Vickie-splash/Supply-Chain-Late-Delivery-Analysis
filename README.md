@@ -439,8 +439,9 @@ Examining order volume and average delay days across different order item quanti
 | **5** | 20,385.00 | 0.57 |
 | **Grand Total** | **180,519** | **0.57** |
 
+
 #### Key Findings
-* **Single-Item Orders Make Up Over Half of All Volume:** Orders with a quantity of **1** account for **99,134** out of **180,519** total records—more than half of the entire dataset.
-* **Multi-Item Orders Are Evenly Split:** Orders containing **2, 3, 4, or 5** items each sit around **20,315 to 20,385** records, showing an almost identical distribution across multi-item orders.
-* **Order Size Does Not Increase Delay Time:** The **Average Delay Days** stays virtually flat between **0.56 and 0.57 days** (averaging **0.57 days** overall) regardless of whether a customer buys **1** item or **5** items—proving that order quantity is not what causes shipping delays.
+* **Single-Item Orders Account for Over Half of Late Deliveries:** Orders with just **1 item** account for **99,134** out of **180,519** total late deliveries, more than half of all delayed shipments.
+* **Larger Orders Share the Remaining Delays Evenly:** Orders with **2, 3, 4, or 5 items** each record almost the exact same number of late deliveries, sitting between **20,315 and 20,385**.
+* **Buying More Items Does Not Cause Longer Delays:** The average delay stays almost identical between **0.56 and 0.57 days**, whether an order has **1 item** or **5 items**. This shows that order size is not what makes shipments take longer.
 
