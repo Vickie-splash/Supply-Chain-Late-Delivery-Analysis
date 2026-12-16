@@ -206,21 +206,30 @@ Analyzing order volume and average delay days across shipping mode reveals how e
 * **Same Day Has Small Delays on Average:** **Same Day** is the least used option (**9,737** orders) and averages **0.48 days** (about 11.5 hours) of delay, bringing the overall average delay across all **180,519** orders to **0.57 days** (about 13.7 hours).
 
 
+
+
+
 ### Late Deliveries vs. Total Orders by Market
 Comparing total late deliveries against the total number of orders in each market shows how order volume relates to shipping delays across global regions:
 
-| Market | Total Late Delivery | Number of Orders | Late Delivery Rate (%) |
-| :--- | :---: | :---: | :---: |
-| **LATAM** | 28,044 | 51,594 | 54.36% |
-| **Europe** | 27,743 | 50,252 | 55.21% |
-| **Pacific Asia** | 22,712 | 41,260 | 55.05% |
-| **USCA** | 14,138 | 25,799 | 54.80% |
-| **Africa** | 6,340 | 11,614 | 54.59% |
-| **Grand Total** | **98,977** | **180,519** | **54.83%** |
+| Market | Total Late Delivery | Number of Orders |
+| :--- | :---: | :---: |
+| **LATAM** | 28,044 | 51,594 |
+| **Europe** | 27,743 | 50,252 |
+| **Pacific Asia** | 22,712 | 41,260 |
+| **USCA** | 14,138 | 25,799 |
+| **Africa** | 6,340 | 11,614 |
+| **Grand Total** | **98,977** | **180,519** |
 
 #### Key Insights
-* **More Orders Bring More Delays:** **LATAM** (**51,594** orders) and **Europe** (**50,252** orders) handle the largest share of company business, which explains why they have the highest numbers of late deliveries (**28,044** and **27,743**).
-* **Over Half of Orders Are Late Everywhere:** Across all **180,519** orders, **98,977** arrived late—an overall late delivery rate of **54.83%**. Every single market falls within a tight range of **54.36% to 55.21%**, meaning more than 1 in 2 orders runs late regardless of where the customer is located.
-* **Small Markets Face the Same Delay Risk:** Even though **Africa** (**11,614** orders) and **USCA** (**25,799** orders) have fewer total late deliveries, their customers experience late shipments just as frequently (**54.59%** and **54.80%**) as customers in larger markets.
-* **Company-Wide Issue, Not Regional:** Because every market performs almost identically, shipping delays are driven by broader operational factors—such as shipping methods and scheduling—rather than geography alone.
+
+
+
+
+
+
+
+
+
+
 
