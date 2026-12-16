@@ -2,7 +2,7 @@
 
 
 
-> **A Structured Lending & Credit Risk Analysis Using Excel, SQL and PowerBI | Prepared by Victoria Onyenso**
+> **A Structured Supply& Late Delivery Analysis Using Excel,and PowerBI | Prepared by Victoria Onyenso**
 
 ## Key Metrics at a Glance
 
@@ -136,7 +136,7 @@ Across the dataset, a total of **98,977 orders** were delivered late. Breaking d
   
 * **Lower delays in USCA and Africa:** **USCA** (14,138) and **Africa** (6,340) have the fewest late deliveries 
 
-### Late Deliveries By Order Region 
+
 
 ### Late Deliveries by Order Region
 Breaking down the **98,977** late deliveries across individual regions shows the exact areas experiencing the highest volume of shipping delays:
@@ -168,6 +168,9 @@ Breaking down the **98,977** late deliveries across individual regions shows the
 | **Central Asia** | 306 |
 | **Grand Total** | **98,977** |
 
+
+
+
 #### Key Insights
 * **Top Two Regions:** Late deliveries happen most in **Central America** (15,518), followed closely by **Western Europe** (15,140).
   
@@ -179,6 +182,22 @@ Breaking down the **98,977** late deliveries across individual regions shows the
 
 
 
+### Delivery Performance & Average Delay by Shipping Mode
+Analyzing order volume and average delay days across shipping mode reveals how each delivery option performs against its scheduled timeline:
+
+| Shipping Mode | Total Orders | Average Delay (Days) |
+| :--- | :---: | :---: |
+| **Standard Class** | 107,752 | 0.00 |
+| **Second Class** | 35,216 | 1.99 |
+| **First Class** | 27,814 | 1.00 |
+| **Same Day** | 9,737 | 0.48 |
+| **Grand Total** | **180,519** | **0.57** |
+
+#### Key Insights
+* **Second Class Has the Highest Delay:**  having the longest average delay at **1.99 days** across **35,216** orders, making it the slowest shipping option 
+* **First Class Consistently Runs Late:** **First Class** averages **1.00 day** of delay across **27,814** orders, showing that expedited orders frequently miss their tighter delivery windows.
+* **Standard Class Averages Zero Overall Delay:** Although **Standard Class** handles the largest share of orders (**107,752**; **59.69%** of all orders), its overall average delay is **0.00 days** because early and on-time shipments balance out late deliveries.
+* **Same Day Shows Minor Average Delay:** **Same Day** has the smallest order volume (**9,737** orders) and a low overall average delay of **0.48 days**, bringing the company-wide average delay across all **180,519** orders to **0.57 days**.
 
 
 
