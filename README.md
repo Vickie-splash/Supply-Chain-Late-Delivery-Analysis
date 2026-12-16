@@ -362,4 +362,22 @@ Comparing total order counts against late deliveries across these featured produ
 
 
 
+### Order Volume vs. Late Deliveries by Customer Segment
+Comparing total orders against late deliveries across customer segments shows how order volume and shipping delays are distributed across buyer types:
+
+| Customer Segment | Number of Orders | Total Late Delivery |
+| :--- | :---: | :---: |
+| **Consumer** | 93,504 | 51,248 |
+| **Corporate** | 54,789 | 29,982 |
+| **Home Office** | 32,226 | 17,747 |
+| **Grand Total** | **180,519** | **98,977** |
+
+#### Key Insights
+* **Consumer Drives Over Half of Volume and Delays:** The **Consumer** segment accounts for the largest share of activity with **93,504** orders and **51,248** late deliveries.
+  
+* **Corporate and Home Office Follow Behind:** **Corporate** ranks second with **54,789** orders and **29,982** late deliveries, while **Home Office** is the smallest  at **32,226** orders and **17,747** late deliveries.
+  
+* **Over Half of Orders Are Late in Every Segment:** Comparing the two columns side by side shows that more than 50% of orders arrive late across every customer type—**Consumer** (**51,248** out of **93,504**), **Corporate** (**29,982** out of **54,789**), and **Home Office** (**17,747** out of **32,226**).
+  
+* Because late deliveries scale directly with order volume across all three segments, **Consumer** customers experience the highest total number of delayed shipments, while **Corporate** and **Home Office** buyers face the same recurring delay pattern on a smaller order base.
 
