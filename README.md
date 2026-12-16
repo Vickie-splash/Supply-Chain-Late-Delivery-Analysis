@@ -47,18 +47,18 @@ The dataset (`DataCoSupplyChainDataset.csv`) has about **180,000 order lines** a
 | Column Name | Data Type | What It Means |
 | :--- | :--- | :--- |
 | `Order Id` / `Order Item Id` | Integer | Unique ID numbers for each order and order item |
-| `Customer Fname` / `Lname` | Text | Customer first and last names (combined into `Customer_Name`)[span_2](start_span)[span_2](end_span) |
-| `order date (DateOrders)` | Date/Time | The date and time the customer placed the order[span_3](start_span)[span_3](end_span) |
-| `shipping date (DateOrders)` | Date/Time | The date and time the order was shipped out[span_4](start_span)[span_4](end_span) |
-| `Days for shipping (real)` | Integer | Actual number of days it took to ship the order[span_5](start_span)[span_5](end_span) |
-| `Days for shipment (scheduled)` | Integer | Expected number of days the shipment was supposed to take[span_6](start_span)[span_6](end_span) |
-| `Delivery Status` | Text | Whether the order was late, on time, early, or cancelled[span_7](start_span)[span_7](end_span) |
+| `Customer Fname` / `Lname` | Text | Customer first and last names (combined into `Customer_Name`)|
+| `order date (DateOrders)` | Date/Time | The date and time the customer placed the order |
+| `shipping date (DateOrders)` | Date/Time | The date and time the order was shipped out|
+| `Days for shipping (real)` | Integer | Actual number of days it took to ship the order |
+| `Days for shipment (scheduled)` | Integer | Expected number of days the shipment was supposed to take |
+| `Delivery Status` | Text | Whether the order was late, on time, early, or cancelled |
 | `Shipping Mode` | Text | Shipping option chosen (e.g., Standard Class, First Class, Same Day) |
-| `Market` & `Order Region` | Text | The global market and specific region where the order was placed[span_8](start_span)[span_8](end_span) |
-| `Category Name` | Text | The category of the product ordered[span_9](start_span)[span_9](end_span) |
-| `Sales` | Decimal | Total sales amount for the order line[span_10](start_span)[span_10](end_span) |
-| `Discount` | Decimal | Discount given on the order line[span_11](start_span)[span_11](end_span) |
-| `Profit` | Decimal | Net profit (or loss) made on the order line[span_12](start_span)[span_12](end_span) |
+| `Market` & `Order Region` | Text | The global market and specific region where the order was placed |
+| `Category Name` | Text | The category of the product ordered |
+| `Sales` | Decimal | Total sales amount for the order line|
+| `Discount` | Decimal | Discount given on the order line |
+| `Profit` | Decimal | Net profit (or loss) made on the order line |
 
 ---
 
