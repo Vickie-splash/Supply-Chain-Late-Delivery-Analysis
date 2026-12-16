@@ -416,12 +416,15 @@ Comparing scheduled shipping days against actual delivery time across each shipp
 | **Standard Class** | 4 | 4.00 |
 | **Grand Total** | **2.93** | **3.50** |
 
-#### Key Findings 
 
-* **Second Class Has the Biggest Delay Gap:** **Second Class** orders are scheduled to ship in **2 days**, but actually take nearly **4 days** (**3.99 days**) on average almost double the promised time.
-* **First Class Consistently Runs One Day Behind:** **First Class** orders are scheduled for **1 day**, yet take an average of **2 days** to arrive meaning customers paying for faster shipping still experience routine delays.
-* **Same Day Misses Its Zero-Day Target:** **Same Day** orders are promised in **0 days** (the same day), but take an average of **0.48 days** (nearly half a day), showing that many orders slip past the cutoff.
-* **Standard Class Is the Only Mode Meeting Its Schedule:** **Standard Class** is scheduled for **4 days** and takes an average of **4.00 days** (**3.996 days**), making it the only shipping option where actual delivery time matches the promised timeline.
-* **Overall Shipping Takes Longer Than Planned:** Across all orders, shipments are scheduled to take **2.93 days** on average but actually take **3.50 days**—an average delay of more than half a day per order.
+
+
+#### Key Insights
+* **Second Class Takes Almost Twice as Long as Promised:** **Second Class** orders are scheduled to arrive in **2 days**, but they actually take nearly **4 days** (**3.99 days**) on average.
+* **First Class Always Runs One Day Late:** **First Class** orders are promised in **1 day**, yet they take **2 days** on average, meaning customers paying extra for faster shipping still get delayed orders.
+* **Same Day Orders Often Slip Behind:** **Same Day** orders are scheduled for **0 days** (same-day delivery), but take **0.48 days** on average, showing that many orders miss the same-day window.
+* **Only Standard Class Delivers on Schedule:** **Standard Class** is scheduled for **4 days** and takes **4.00 days** on average, making it the only shipping option that actually meets its promised timeline.
+* **Shipping Takes Longer Than Planned Overall:** Across the entire business, orders are scheduled to take **2.93 days** on average, but actually take **3.50 days** to arrive.
+
 
 
