@@ -2,7 +2,7 @@
 
 
 
-> **A Structured Supply& Late Delivery Analysis Using Excel,and PowerBI | Prepared by Victoria Onyenso**
+> **A Structured Supply & Late Delivery Analysis Using Excel,and PowerBI | Prepared by Victoria Onyenso**
 
 ## Key Metrics at a Glance
 
@@ -24,7 +24,7 @@
 
 ## Domain & Supply Chain Context
 
-An E-commerce business rely on timely order fulfillment to retain customers and protect profit margins. This report presents a structured fulfillment and late delivery analysis of 180,000 order lines across 53 columns from the DataCo Smart Supply Chain dataset. It evaluates which shipping modes, markets, regions, and product categories drive delivery delays and profit losses. It also provides insights on where fulfillment operations can improve to reduce customer churn.
+An E-commerce business rely on timely order fulfillment to retain customers and protect profit margins. This report presents a structured supply and late delivery analysis of 180,000 orders across 53 columns from the DataCo Smart Supply Chain dataset. It evaluates which shipping modes, markets, regions, and product categories drive delivery delays and profit losses. It also provides insights on where fulfillment operations can improve to reduce customer churn.
 
 ## Background & Purpose of the Study
 
@@ -42,7 +42,7 @@ The project was carried out as a multi-tool data analytics project using:
 ## 3. Data Description
 
 ### Dataset Overview
-The dataset (`DataCoSupplyChainDataset.csv`) has about **180,000 order lines** and **53 columns**. It covers order and shipping dates, expected vs. actual shipping days, delivery status, shipping modes, markets, regions, product categories, sales, discounts, and profits
+The dataset (`DataCoSupplyChainDataset.csv`) has about **180,000 order ** and **53 columns**. It covers order and shipping dates, expected vs. actual shipping days, delivery status, shipping modes, markets, regions, product categories, sales, discounts, and profits
 
 | Column Name | Data Type | What It Means |
 | :--- | :--- | :--- |
@@ -70,9 +70,9 @@ To keep the work organized and easy to check, the dataset was cleaned in Excel a
 * Opened `DataCoSupplyChainDataset.csv` in Excel using **Data → From Text/CSV** and set File Origin to **1252: Western European** so customer and location names display properly.
 
 ### 2. Removing Unneeded Columns (`Clean_Data`)
-Deleted columns that had masked data, were empty, or added no value to the analysis:
-* `Customer Email` (masked data)
-* `Customer Password` (masked data)
+Deleted columns that  were empty, or added no value to the analysis:
+* `Customer Email` (not needed for )
+* `Customer Password` (not needed for analysis )
 * `Product Description` (empty)
 * `Product Image` (not needed for analysis)
 * `Order Zipcode` (mostly blank)
@@ -129,7 +129,7 @@ Across the dataset, a total of **98,977 orders** were delivered late. Breaking d
 
 
 #### Key Findings 
-* **Top Two Markets Drive Most Of The Delays:** **LATAM** (28,044 late deliveries) and **Europe** (27,743 late deliveries) have the highest numbers of late orders .
+* **Top Two Markets Have Most Of The Delays:** **LATAM** (28,044 late deliveries) and **Europe** (27,743 late deliveries) have the highest numbers of late deliveries.
 
   
 * **3rd Highest Market, Pacific Asia:**  with **22,712** late deliveries (22.95%)
@@ -176,13 +176,13 @@ Breaking down the **98,977** late deliveries across individual regions shows the
   
 * **Regional Concentration:** **South America** (8,111), **Oceania** (5,482), and **Southeast Asia** (5,297) round out the top five regions, while **Central Asia** (306) and **Canada** (468) record the lowest numbers of late orders.
   
-* **Volume vs. Delay Rate:** Just like at the market level, smaller regions show lower late-delivery counts mainly because they have fewer total orders, not necessarily because shipping is faster. 
+* **Volume vs. Delay Rate:** Just like at the market level, smaller regions show lower late delivery counts mainly because they have fewer total orders, not necessarily because shipping is faster. 
 
 
 
 
 
-### Delivery Performance & Average Delay by Shipping Mode
+### Total Orders and Average Delay by Shipping Mode
 Analyzing order volume and average delay days across shipping mode reveals how each delivery option performs against its scheduled timeline:
 
 | Shipping Mode | Total Orders | Average Delay (Days) |
@@ -200,7 +200,7 @@ Analyzing order volume and average delay days across shipping mode reveals how e
 #### Key Findings 
 * **Second Class Has the Worst Delay:It has the longest average delay at **1.99 days (nearly 2 full days)** across **35,216** orders making it the slowest shipping option.
   
-* **First Class Runs 1 Day Behind Schedule:** **First Class** orders (**27,814** orders) arrive an average of **1.00 day** late. Because customers pay more for faster shipping, a consistent 1-day delay creates a high risk of customer frustration.
+* **First Class Runs 1 Day Behind Schedule:** **First Class** orders (**27,814** orders) arrive an average of **1.00 day** late. Because customers pay more for faster shipping, a consistent 1 day delay creates a high risk of customer frustration.
 * **Standard Class Has Average Zero Delay: handles the bulk of all orders (**107,752** orders), and its average delay is **0.00 days**.
   
 * **Same Day Has Small Delays on Average:** **Same Day** is the least used option (**9,737** orders) and averages **0.48 days** (about 11.5 hours) of delay, bringing the overall average delay across all **180,519** orders to **0.57 days** (about 13.7 hours).
@@ -224,7 +224,7 @@ Comparing total late deliveries against the total number of orders in each marke
 
 
 #### Key Findings 
-* **Late Deliveries Move Directly with Order Volume:** Markets with higher order counts automatically record higher late deliveries, **LATAM** leads in both total orders (**51,594**) and late deliveries (**28,044**), while **Africa** has the lowest numbers in both categories (**11,614** total orders and **6,340** late deliveries).
+* **Late Deliveries Move Directly with Order Volume:** Markets with higher order counts automatically  have higher late deliveries, **LATAM** leads in both total orders (**51,594**) and late deliveries (**28,044**), while **Africa** has the lowest numbers in both categories (**11,614** total orders and **6,340** late deliveries).
 
 *  Because late deliveries rise proportionally with order volume across all five markets, simply growing order volume in smaller markets like **Africa** or **USCA** will generate just as many delays unless the underlying shipping problems are fixed.
 
@@ -240,7 +240,7 @@ Comparing total late deliveries against the total number of orders in each marke
 
 
 
-### Order Volume vs. Late Deliveries by Top 4 Region and Country 
+### Order Volume vs. Late Deliveries by Top 4 Region and their Countries 
 Breaking down **Western Europe**, **West of USA**, **West Asia**, and **West Africa** into individual countries reveals which specific nations drive late deliveries within each region:
 
 | Order Region / Country | Number of Orders | Total Late Delivery |
@@ -295,7 +295,7 @@ Breaking down **Western Europe**, **West of USA**, **West Asia**, and **West Afr
 * **Western Europe Dominates This Group:** **Western Europe** accounts for more than half of all orders (**27,109** out of **44,807**) and late deliveries (**15,140** out of **24,728**) across these four regions, driven largely by **Francia** (**13,222** orders; **7,341** late) and **Alemania** (**9,564** orders; **5,383** late).
   
 * In **West Asia**, **Turquía** generates over half of the region's orders (**3,395** out of **6,009**) and late deliveries (**1,894** out of **3,322**). Similarly, **Nigeria** accounts for more than 60% of **West Africa's** total orders (**2,309** out of **3,696**) and late deliveries (**1,225** out of **1,953**).
-* **More Than Half of Orders Run Late Across Every Region:** Comparing the two columns side by side shows that orders arrive late in every region—**Western Europe** (**15,140** late out of **27,109**), **West of USA** (**4,313** late out of **7,993**), **West Asia** (**3,322** late out of **6,009**), and **West Africa** (**1,953** late out of **3,696**).
+* **More Than Half of Orders Run Late Across Every Region:** Comparing the two columns side by side shows that orders arrive late in every region, **Western Europe** (**15,140** late out of **27,109**), **West of USA** (**4,313** late out of **7,993**), **West Asia** (**3,322** late out of **6,009**), and **West Africa** (**1,953** late out of **3,696**).
 
 * A few low volume countries experienced a 100% late delivery count such as **Luxemburgo** (**10** of **10**), **Armenia** (**5** of **5**), **República de Gambia** (**5** of **5**), and **Sáhara Occidental** (**2** of **2**)
 while **Omán** (**8** orders), **Baréin** (**4** orders), and **Kuwait** (**2** orders) recorded **0** late deliveries.
@@ -353,8 +353,8 @@ Comparing total order counts against late deliveries across these featured produ
 | **Grand Total** | **157,272** | **86,079** |
 
 #### Key Findings 
-* **Top Three Products Drive High Delay Counts:** **Perfect Fitness Perfect Rip Deck** (**24,515** orders; **13,473** late deliveries), **Nike Men's CJ Elite 2 TD Football Cleat** (**22,246** orders; **12,121** late deliveries), and **Nike Men's Dri-FIT Victory Golf Polo** (**21,035** orders; **11,476** late deliveries) lead both order volume and late delivery counts in this list.
-* **Over Half of Orders Arrive Late for Every Product:** Across all **157,272** orders in this selection, **86,079** were delivered late— nd every single product has more late deliveries than half of its total orders, from **Perfect Fitness Perfect Rip Deck** (**13,473** of **24,515**) down to **Fighting video games** (**455** of **838**).
+* **Top Three Products have high Delay:** **Perfect Fitness Perfect Rip Deck** (**24,515** orders; **13,473** late deliveries), **Nike Men's CJ Elite 2 TD Football Cleat** (**22,246** orders; **12,121** late deliveries), and **Nike Men's Dri-FIT Victory Golf Polo** (**21,035** orders; **11,476** late deliveries) lead both order volume and late delivery counts in this list.
+* **Over Half of Orders Arrive Late for Every Product:** Across all **157,272** orders in this selection, **86,079** were delivered late and every single product has more late deliveries than half of its total orders, from **Perfect Fitness Perfect Rip Deck** (**13,473** of **24,515**) down to **Fighting video games** (**455** of **838**).
   
 * **Oversized & Specialty Gear Included:** Bulky or specialized items such as **Field & Stream Sportsman 16 Gun Fire Safe** (**17,325** orders; **9,516** late), **Pelican Sunstream 100 Kayak** (**15,500** orders; **8,492** late), and **Diamondback Women's Serene Classic Comfort Bi** (**13,729** orders; **7,487** late) account for substantial delay volumes alongside everyday apparel and footwear.
   
@@ -373,7 +373,7 @@ Comparing total orders against late deliveries across customer segments shows ho
 | **Grand Total** | **180,519** | **98,977** |
 
 #### Key Findings 
-* **Consumer Drives Over Half of Volume and Delays:** The **Consumer** segment accounts for the largest share of activity with **93,504** orders and **51,248** late deliveries.
+* **Consumer experiences the highest Delays:** The **Consumer** segment accounts for the largest share of activity with **93,504** orders and **51,248** late deliveries.
   
 * **Corporate and Home Office Follow Behind:** **Corporate** ranks second with **54,789** orders and **29,982** late deliveries, while **Home Office** is the smallest  at **32,226** orders and **17,747** late deliveries.
   
@@ -422,7 +422,7 @@ Comparing scheduled shipping days against actual delivery time across each shipp
 #### Key Insights
 * **Second Class Takes Almost Twice as Long as Promised:** **Second Class** orders are scheduled to arrive in **2 days**, but they actually take nearly **4 days** (**3.99 days**) on average.
 * **First Class Always Runs One Day Late:** **First Class** orders are promised in **1 day**, yet they take **2 days** on average, meaning customers paying extra for faster shipping still get delayed orders.
-* **Same Day Orders Often Slip Behind:** **Same Day** orders are scheduled for **0 days** (same-day delivery), but take **0.48 days** on average, showing that many orders miss the same-day window.
+* **Same Day Orders Often Slip Behind:** **Same Day** orders are scheduled for **0 days** (same-day delivery), but take **0.48 days** on average, showing that many orders miss the same day window.
 * **Only Standard Class Delivers on Schedule:** **Standard Class** is scheduled for **4 days** and takes **4.00 days** on average, making it the only shipping option that actually meets its promised timeline.
 * **Shipping Takes Longer Than Planned Overall:** Across the entire business, orders are scheduled to take **2.93 days** on average, but actually take **3.50 days** to arrive.
 
