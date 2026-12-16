@@ -201,7 +201,7 @@ Analyzing order volume and average delay days across shipping mode reveals how e
 *Second Class Has the Worst Delay:It has the longest average delay at **1.99 days (nearly 2 full days)** across **35,216** orders making it the slowest shipping option.
   
 * **First Class Runs 1 Day Behind Schedule:** **First Class** orders (**27,814** orders) arrive an average of **1.00 day** late. Because customers pay more for faster shipping, a consistent 1 day delay creates a high risk of customer frustration.
-* **Standard Class Has Average Zero Delay: handles the bulk of all orders (**107,752** orders), and its average delay is **0.00 days**.
+Standard Class Has Average Zero Delay: handles the bulk of all orders (**107,752** orders), and its average delay is **0.00 days**.
   
 * **Same Day Has Small Delays on Average:** **Same Day** is the least used option (**9,737** orders) and averages **0.48 days** (about 11.5 hours) of delay, bringing the overall average delay across all **180,519** orders to **0.57 days** (about 13.7 hours).
 
@@ -441,7 +441,7 @@ Examining order volume and average delay days across different order item quanti
 
 
 #### Key Findings
-* **Single-Item Orders Account for Over Half of Late Deliveries:** Orders with just **1 item** account for **99,134** out of **180,519** total late deliveries, more than half of all delayed shipments.
+* **Single Item Orders Account for Over Half of Late Deliveries:** Orders with just **1 item** account for **99,134** out of **180,519** total late deliveries, more than half of all delayed shipments.
 * **Larger Orders Share the Remaining Delays Evenly:** Orders with **2, 3, 4, or 5 items** each record almost the exact same number of late deliveries, sitting between **20,315 and 20,385**.
 * **Buying More Items Does Not Cause Longer Delays:** The average delay stays almost identical between **0.56 and 0.57 days**, whether an order has **1 item** or **5 items**. This shows that order size is not what makes shipments take longer.
 
