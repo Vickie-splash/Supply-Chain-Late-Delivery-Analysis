@@ -505,7 +505,7 @@ Update daily cutoff times for **First Class** (**1 day** promised vs. **2 days**
 
 #### 3. Copy What Already Works on Early Deliveries 
 * Look closely at the **8.52M** in orders that arrived *early* (**Advance shipping**) to see which warehouses, delivery companies, and pickup times consistently beat their deadlines.
-* **Use Those Same Habits on Slow Routes:** Copy those exact delivery partners and pickup schedules onto slower routes in **LATAM** and **Europe**.
+* **Use Those Same pattern on Slow Routes:** Copy those exact delivery partners and pickup schedules onto slower routes in **LATAM** and **Europe**.
 
 
 #### 4. Stop Delayed Orders From Turning Into Cancellations
