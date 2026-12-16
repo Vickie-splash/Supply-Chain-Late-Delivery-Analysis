@@ -138,12 +138,8 @@ Across the dataset, a total of **98,977 orders** were delivered late. Breaking d
 
 ### Late Deliveries By Order Region 
 
-
-
-
-
-
-
+### Late Deliveries by Order Region
+Breaking down the **98,977** late deliveries across individual regions shows the exact areas experiencing the highest volume of shipping delays:
 
 | Order Region | Total Late Delivery |
 | :--- | :---: |
@@ -171,6 +167,18 @@ Across the dataset, a total of **98,977 orders** were delivered late. Breaking d
 | **Canada** | 468 |
 | **Central Asia** | 306 |
 | **Grand Total** | **98,977** |
+
+#### Key Insights
+* **Top Two Regions:** Late deliveries happen most in **Central America** (15,518), followed closely by **Western Europe** (15,140).
+  
+* **Regional Concentration:** **South America** (8,111), **Oceania** (5,482), and **Southeast Asia** (5,297) round out the top five regions, while **Central Asia** (306) and **Canada** (468) record the lowest numbers of late orders.
+  
+* **Volume vs. Delay Rate:** Just like at the market level, smaller regions show lower late-delivery counts mainly because they have fewer total orders, not necessarily because shipping is faster. 
+
+
+
+
+
 
 
 
