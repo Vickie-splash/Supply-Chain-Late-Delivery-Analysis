@@ -71,7 +71,7 @@ To keep the work organized and easy to check, the dataset was cleaned in Excel a
 
 ### 2. Removing Unneeded Columns (`Clean_Data`)
 Deleted columns that  were empty, or added no value to the analysis:
-* `Customer Email` (not needed for )
+* `Customer Email` (not needed for analysis )
 * `Customer Password` (not needed for analysis )
 * `Product Description` (empty)
 * `Product Image` (not needed for analysis)
@@ -481,6 +481,31 @@ More than half of the company's revenue is tied to delayed orders. Fixing late d
 
 #### 6. Early Deliveries Show Faster Shipping Is Already Possible
 * **8.52M** in sales arrived *early* (**Advance shipping**), which is higher than the **6.57M** that arrived strictly on time (**Shipping on time**).
-* **What This Means for the Business:** The shipping
+
+
+### 7. Recommendations
+
+#### 1. Fix Checkout Delivery Promises and Speed Up Warehouse Dispatch
+* **Give Honest Delivery Estimates at Checkout:** Change the **Second Class** delivery estimate from **2 days** to **4 days** (or speed up shipping) so customers are not promised delivery dates the company cannot meet. Also check **First Class** (**1 day** promised vs. **2 days** actual) and **Same Day** (**0 days** promised vs. **0.48 days** actual) so orders placed late in the day are given realistic arrival dates.
+* **Stop Orders From Sitting in the Warehouse:** Because **First Class** always runs **1 day** late and **Second Class** runs nearly **2 days** late no matter how many items are ordered, check how long orders wait between being placed and being handed to the delivery driver. Setting earlier daily order cutoffs or adding a late-afternoon driver pickup can remove this delay.
+
+#### 2. Focus on the Top 5 Busiest Hubs First
+* **Fix Shipping in the Biggest Problem Areas:** Start by reviewing delivery partners and warehouse speed in **Central America** (within **LATAM**) and **Western Europe**—especially **France** and **Germany** along with these countries **Turkey** (West Asia) and **Nigeria** (West Africa).
+* **Speed Up Single-Item Orders for Everyday Shoppers:** Since individual **Consumer** shoppers (over **50%** of orders) and **1-item orders** (over **54%** of volume) make up most of the delayed packages, set up a fast-track packing line just for single-item orders in these top hubs.
+* **Why This Matters:** Fixing just these top locations will solve most of the company's late deliveries and protect the **$20.13M** in sales currently affected by delays—without needing to overhaul every country at once.
+
+#### 3. Copy What Already Works on Early Deliveries
+* **Look at Why Some Orders Arrive Early:** Review the **8.52M** in orders that arrived *early* (**Advance shipping**) to see which warehouses, delivery partners, and routes are consistently beating their deadlines.
+* **Use Those Same Methods on Slow Routes:** Take the pickup schedules, carrier choices, and packing habits from those early orders and use them on slower routes in **LATAM** and **Europe**.
+.
+#### 4. 
+* **Send Automatic Updates When Orders Run Behind:** Message customers automatically if their order is delayed at the warehouse and offer a small shipping credit or discount so they do not cancel.
+
+
+#### 5. Fix Shipping Delays Before Pushing for Growth in Smaller Markets
+* **Hold Off on Aggressive Growth Until Delays Drop:** Because late deliveries rise at the exact same pace as order volume in every region and month, pushing for more sales in smaller markets like **Africa** (**6,340** late) or **USCA** (**14,138** late) will only create more late orders.
+
+
+  
 
 
