@@ -235,7 +235,12 @@ Comparing total late deliveries against the total number of orders in each marke
 
 
 
-### Order Volume vs. Late Deliveries by Region and Country 
+
+
+
+
+
+### Order Volume vs. Late Deliveries by Top 4 Region and Country 
 Breaking down **Western Europe**, **West of USA**, **West Asia**, and **West Africa** into individual countries reveals which specific nations drive late deliveries within each region:
 
 | Order Region / Country | Number of Orders | Total Late Delivery |
@@ -286,17 +291,15 @@ Breaking down **Western Europe**, **West of USA**, **West Asia**, and **West Afr
 | Sáhara Occidental | 2 | 2 |
 | **Grand Total** | **44,807** | **24,728** |
 
-#### Key Findings 
-
+#### Key Insights
 * **Western Europe Dominates This Group:** **Western Europe** accounts for more than half of all orders (**27,109** out of **44,807**) and late deliveries (**15,140** out of **24,728**) across these four regions, driven largely by **Francia** (**13,222** orders; **7,341** late) and **Alemania** (**9,564** orders; **5,383** late).
   
-* **Single-Country Concentration Within Regions:** In **West Asia**, **Turquía** generates over half of the region's orders (**3,395** out of **6,009**) and late deliveries (**1,894** out of **3,322**).
-* Similarly, **Nigeria** accounts for more than 60% of **West Africa's** total orders (**2,309** out of **3,696**) and late deliveries (**1,225** out of **1,953**).
-  
+* In **West Asia**, **Turquía** generates over half of the region's orders (**3,395** out of **6,009**) and late deliveries (**1,894** out of **3,322**). Similarly, **Nigeria** accounts for more than 60% of **West Africa's** total orders (**2,309** out of **3,696**) and late deliveries (**1,225** out of **1,953**).
+* **More Than Half of Orders Run Late Across Every Region:** Comparing the two columns side by side shows that orders arrive late in every region—**Western Europe** (**15,140** late out of **27,109**), **West of USA** (**4,313** late out of **7,993**), **West Asia** (**3,322** late out of **6,009**), and **West Africa** (**1,953** late out of **3,696**).
 
-  
 * A few low volume countries experienced a 100% late delivery count such as **Luxemburgo** (**10** of **10**), **Armenia** (**5** of **5**), **República de Gambia** (**5** of **5**), and **Sáhara Occidental** (**2** of **2**)
-
 while **Omán** (**8** orders), **Baréin** (**4** orders), and **Kuwait** (**2** orders) recorded **0** late deliveries.
+
+
 
 
