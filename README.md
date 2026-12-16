@@ -42,7 +42,7 @@ The project was carried out as a multi-tool data analytics project using:
 ## Data Description
 
 ### Dataset Overview
-The dataset (`DataCoSupplyChainDataset.csv`) has about **180,000 order lines** and **53 columns**[span_0](start_span)[span_0](end_span). It covers order and shipping dates, expected vs. actual shipping days, delivery status, shipping modes, markets, regions, product categories, sales, discounts, and profit[span_1](start_span)[span_1](end_span).
+The dataset (`DataCoSupplyChainDataset.csv`) has about **180,000 order lines** and **53 columns**. It covers order and shipping dates, expected vs. actual shipping days, delivery status, shipping modes, markets, regions, product categories, sales, discounts, and profits
 
 | Column Name | Data Type | What It Means |
 | :--- | :--- | :--- |
@@ -84,6 +84,21 @@ Deleted columns that had masked data, were empty, or added no value to the analy
 ### 4. Checking for Errors & Cleaning Text 
 * **Error Checks:** Checked the dataset for duplicate order item rows (0 found) and negative sales ( 0 found)
 * **Text Clean-Up:** Trimmed extra spaces and fixed inconsistent capitalization across product category and region names
+
+## 4. Methodology
+
+### Analytical Tools
+This project uses a multi-stage workflow combining Microsoft Excel, SQL, and Power BI across approximately 180,000 order lines and 53 columns from `DataCoSupplyChainDataset.csv`.
+
+| Stage | Tool | Core Activities & Deliverables |
+| :--- | :--- | :--- |
+| 1. Data Preparation & Cleaning | Microsoft Excel (`Raw_Data`, `Clean_Data`, `Final_Data`) | Imported `DataCoSupplyChainDataset.csv` using `1252: Western European` encoding; removed masked, empty, or unneeded columns (`Customer Email`, `Customer Password`, `Product Description`, `Product Image`, `Order Zipcode`); merged `Customer_Name`; split out `Order Date`, `Year`, and `Month`; calculated `Delay_Days`; checked for duplicate order items and negative sales; and standardized text fields|
+| 2. Supply Chain & Profit Querying | SQL | Queried the cleaned order records to analyze delivery status shares, late delivery rates and average delays by shipping mode, market, and region,monthly trends, and profit on late vs. on-time orders |
+| 3. Interactive Visualization | Microsoft Power BI | Built an interactive dashboard with KPI cards, slicers, and visuals tracking delivery performance, shipping modes, regions, product categories, sales, and profit |
+
+### Excel Functions Used
+* `TRIM` — Removed extra spaces from text columns[span_4](start_span)[span_4](end_span).
+* `PROPER` — Standardized capitalization across colunmsf
 
 
 
