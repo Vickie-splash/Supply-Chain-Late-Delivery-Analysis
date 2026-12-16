@@ -94,7 +94,12 @@ This project uses a multi-stage workflow combining Microsoft Excel, SQL, and Pow
 | :--- | :--- | :--- |
 | 1. Data Preparation & Cleaning | Microsoft Excel (`Raw_Data`, `Clean_Data`, `Final_Data`) | Imported `DataCoSupplyChainDataset.csv` using `1252: Western European` encoding; removed masked, empty, or unneeded columns (`Customer Email`, `Customer Password`, `Product Description`, `Product Image`, `Order Zipcode`); merged `Customer_Name`; split out `Order Date`, `Year`, and `Month`; calculated `Delay_Days`; checked for duplicate order items and negative sales; and standardized text fields|
 
+
+| Stage | Tool | Core Activities & Deliverables |
+| :--- | :--- | :--- |
 | 2. Interactive Visualization | Microsoft Power BI | Built an interactive dashboard with KPI cards, slicers, and visuals tracking delivery performance, shipping modes, regions, product categories, sales, and profit |
+
+
 
 ### Excel Functions Used
 * `TRIM` : Removed extra spaces from text columns.
