@@ -99,7 +99,7 @@ This project uses a multi-stage workflow combining Microsoft Excel, SQL, and Pow
 ### Excel Functions Used
 * `TRIM` : Removed extra spaces from text columns.
 * `PROPER` : Standardized capitalization across colunms
-* ` COUNTIF : To check for values < O across Sales
+* ` COUNTIF : To check for values < 0 across Sales
 
 
 
