@@ -4,7 +4,7 @@
 
 > **A Structured Supply & Late Delivery Analysis Using Excel And PowerBI | Prepared by Victoria Onyenso**
 
-## Key Metrics at a Glance
+
 
 
 ## Table of Contents
